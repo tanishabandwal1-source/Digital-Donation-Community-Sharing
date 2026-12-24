@@ -1,6 +1,7 @@
 PROGRESS REPORT
 
 Milestone 1 – Project Selection and Problem Definition
+
 Project Title: Digital Donation and Community Sharing System
 
 Member 1 - Tanisha Bandwal 
